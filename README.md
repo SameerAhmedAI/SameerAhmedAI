@@ -1,6 +1,10 @@
 # 💫 About Me:
-- 🔭 I'm currently working on AI/ML applications — from computer vision to RAG-based systems<br>- 🤝 Open to interesting collaborations in Computer Vision and NLP<br>- 🧠 I enjoy working on the ML-deployment side of things — turning models into usable apps<br>- 🌱 I'm currently learning advanced NLP and embedded AI systems (ESP32)<br>- 💬 Ask me about Computer Vision, RAG pipelines, or full-stack development<br>- ⚡ Fun fact: won Runner-Up at ZABEFEST 2024 for a real-time AR clothing try-on system
-
+- 🔭 I'm currently working on AI/ML applications — from computer vision to RAG-based systems<br>
+- 🤝 Open to interesting collaborations in Computer Vision and NLP<br>
+- 🧠 I enjoy working on the ML-deployment side of things — turning models into usable apps<br>
+- 🌱 I'm currently learning advanced NLP and embedded AI systems (ESP32)<br>
+- 💬 Ask me about Computer Vision, RAG pipelines, or full-stack development<br>
+- ⚡ Fun fact: won Runner-Up at ZABEFEST 2024 for a real-time AR clothing try-on system
 
 ## 🌐 Socials:
 [![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-6C63FF?style=flat-square&logo=link&logoColor=white)](https://sameer-ahmed.netlify.app)
