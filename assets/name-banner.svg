@@ -1,0 +1,52 @@
+<svg width="800" height="180" viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="typeClip">
+      <rect x="0" y="0" width="0" height="180">
+        <animate attributeName="width"
+          values="0;56;112;168;224;280;280;336;392;448;504;560;616;672"
+          keyTimes="0;0.07;0.14;0.21;0.28;0.35;0.40;0.47;0.54;0.61;0.68;0.75;0.82;1"
+          calcMode="discrete"
+          dur="2.2s"
+          fill="freeze"/>
+      </rect>
+    </clipPath>
+    <style>
+      .bg { fill: #0a0e14; }
+      .chrome { fill: #11161f; }
+      .dot-r { fill: #ff5f56; }
+      .dot-y { fill: #ffbd2e; }
+      .dot-g { fill: #27c93f; }
+      .title { fill: #6e7681; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 12px; }
+      .prompt-user { fill: #27c93f; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 14px; }
+      .prompt-path { fill: #6e7681; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 14px; }
+      .name { fill: #e6edf3; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 48px; font-weight: 700; letter-spacing: 2px; }
+      .cursor { fill: #58a6ff; }
+    </style>
+  </defs>
+
+  <!-- outer rounded frame -->
+  <rect x="1" y="1" width="798" height="178" rx="10" class="bg" stroke="#1c2128" stroke-width="1"/>
+
+  <!-- title bar -->
+  <rect x="1" y="1" width="798" height="34" rx="10" class="chrome"/>
+  <rect x="1" y="24" width="798" height="11" class="chrome"/>
+  <circle cx="24" cy="18" r="6" class="dot-r"/>
+  <circle cx="44" cy="18" r="6" class="dot-y"/>
+  <circle cx="64" cy="18" r="6" class="dot-g"/>
+  <text x="400" y="22" text-anchor="middle" class="title">sameerahmedai@github: ~/.profile</text>
+
+  <!-- prompt line -->
+  <text x="24" y="70" class="prompt-user">sameerahmedai@github</text>
+  <text x="185" y="70" class="prompt-path">:~$ whoami</text>
+
+  <!-- typed name, revealed via clip-path -->
+  <g clip-path="url(#typeClip)">
+    <text x="24" y="135" class="name">SAMEER AHMED</text>
+  </g>
+
+  <!-- blinking cursor, appears once typing finishes -->
+  <rect x="700" y="108" width="14" height="34" class="cursor" opacity="0">
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1"
+      dur="1s" begin="2.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

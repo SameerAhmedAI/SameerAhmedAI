@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/name-banner.svg" alt="Sameer Ahmed" width="800"/>
+</div>
+
 # 💫 About Me:
 - 🔭 I'm currently working on AI/ML applications — from computer vision to RAG-based systems<br>
 - 🤝 Open to interesting collaborations in Computer Vision and NLP<br>
