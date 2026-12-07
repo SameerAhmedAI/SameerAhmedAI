@@ -11,7 +11,7 @@
 - ⚡ Fun fact: won Runner-Up at ZABEFEST 2024 for a real-time AR clothing try-on system
 
 ## 🌐 Socials:
-[![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-6C63FF?style=flat-square&logo=link&logoColor=white)](https://sameer-ahmed.netlify.app)
+[![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-6C63FF?style=flat-square&logo=link&logoColor=white)](https://www.sameerahmed.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sameer-ahmed-ai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sameerahmedrahi@gmail.com) 
 
 # 💻 Tech Stack:
